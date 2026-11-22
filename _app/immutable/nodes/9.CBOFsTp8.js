@@ -1,1 +1,0 @@
-import"../chunks/E0jOO2ZS.js";import{t as e}from"../chunks/zzPXKjeI.js";function t(t){e(t,{bereich:`musik`})}export{t as component};
