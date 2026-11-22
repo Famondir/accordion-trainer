@@ -1,0 +1,1 @@
+import"../chunks/E0jOO2ZS.js";import{t as e}from"../chunks/BRsU8iHC.js";function t(t){e(t,{uebung:`tippen`})}export{t as component};

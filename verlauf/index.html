@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="de">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="color-scheme" content="light dark" />
+		<meta name="robots" content="noindex, nofollow" />
+		<title>Accordion Trainer</title>
+		<meta name="description" content="Noten spielen und lesen für Knopfakkordeon, Piano-Akkordeon und Keyboard" />
+		<link rel="manifest" href="../manifest.webmanifest" />
+		<link rel="icon" href="../favicon.svg" />
+		<script>
+			// Gemerktes Farbschema vor dem ersten Zeichnen setzen, sonst blitzt das andere auf.
+			try {
+				var theme = localStorage.getItem('theme');
+				if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+			} catch (e) {}
+		</script>
+		<link href="../_app/immutable/entry/start.C59Qs2K-.js" rel="modulepreload">
+		<link href="../_app/immutable/entry/payload.DSmR2FwN.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/CRzLMJPS.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/DZVAtKPD.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/CW9-Khvd.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/E0jOO2ZS.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/A8NhyygZ.js" rel="modulepreload">
+		<link href="../_app/immutable/entry/app.Dd2ZZKks.js" rel="modulepreload">
+		<link href="../_app/immutable/nodes/0.DjYGXw9j.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/CZIQQmIb.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/DeovkivB.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/C7CClnBV.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/D5_pzdrw.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/BPhxHxpP.js" rel="modulepreload">
+		<link href="../_app/immutable/nodes/2.w1iEiBs8.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/CANrOzOi.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/BvDk3nmA.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/ClvkIF_v.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/BoL2Sap8.js" rel="modulepreload">
+		<link href="../_app/immutable/nodes/9.CBOFsTp8.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/zzPXKjeI.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/BU4nuZmD.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/BZ4k1E3n.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/CfVmOykg.js" rel="modulepreload">
+		
+		<link href="../_app/immutable/assets/0.Ce6_Vyl5.css" rel="stylesheet">
+		<link href="../_app/immutable/assets/Kopfzeile.DFQybq78.css" rel="stylesheet">
+		<link href="../_app/immutable/assets/2.D-76yLA0.css" rel="stylesheet">
+		<link href="../_app/immutable/assets/VerlaufAnsicht.B9RPimoS.css" rel="stylesheet">
+	</head>
+	<body>
+		<div style="display: contents">
+			<script>
+				{
+					__sveltekit_1qvxyu1 = {
+						base: new URL("..", location).pathname.slice(0, -1),
+						version: "1795329446989",
+						assets: "/accordion-trainer"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					import("../_app/immutable/entry/start.C59Qs2K-.js").then(async (kit) => {
+						kit.init(__sveltekit_1qvxyu1);
+						const app = await import("../_app/immutable/entry/app.Dd2ZZKks.js");
+						kit.start(app, element);
+					});
+
+					if ('serviceWorker' in navigator) {
+						const script_url = '../service-worker.js';
+						const policy = globalThis?.window?.trustedTypes?.createPolicy(
+							'sveltekit-trusted-url',
+							{ createScriptURL(url) { return url; } }
+						);
+						const sanitised = policy?.createScriptURL(script_url) ?? script_url;
+						addEventListener('load', function () {
+							navigator.serviceWorker.register(sanitised, { type: 'module' });
+						});
+					}
+				}
+			</script>
+		</div>
+	</body>
+</html>

@@ -1,0 +1,1 @@
+import{B as e,gt as t,ht as n}from"../chunks/E0jOO2ZS.js";import{t as r}from"../chunks/CW9-Khvd.js";import{n as i}from"../chunks/BU4nuZmD.js";function a(a,o){t(o,!0),e(()=>void r(i(`tippen`),{replaceState:!0})),n()}export{a as component};
