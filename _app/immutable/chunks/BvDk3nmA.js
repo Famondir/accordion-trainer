@@ -1,1 +1,0 @@
-var e={alles:{marke:`🎵 Üben im Takt`,name:`Üben im Takt`,kurzname:`Im Takt`,beschreibung:`Noten spielen, Noten lesen und Tippen im Takt`},musik:{marke:`🪗 Accordion Trainer`,name:`Accordion Trainer`,kurzname:`Accordion`,beschreibung:`Noten spielen und lesen für Knopfakkordeon, Piano-Akkordeon und Keyboard`}}.musik;export{e as t};

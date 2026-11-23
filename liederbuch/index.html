@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="de">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="color-scheme" content="light dark" />
+		<meta name="robots" content="noindex, nofollow" />
+		<title>Accordion Trainer</title>
+		<meta name="description" content="Noten spielen und lesen für Knopfakkordeon, Piano-Akkordeon und Keyboard" />
+		<link rel="manifest" href="../manifest.webmanifest" />
+		<link rel="icon" href="../favicon.svg" />
+		<script>
+			// Gemerktes Farbschema vor dem ersten Zeichnen setzen, sonst blitzt das andere auf.
+			try {
+				var theme = localStorage.getItem('theme');
+				if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+			} catch (e) {}
+		</script>
+		<link href="../_app/immutable/entry/start.Caa4f3V_.js" rel="modulepreload">
+		<link href="../_app/immutable/entry/payload.DSmR2FwN.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/CRzLMJPS.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/_zJtpsO2.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/CYJeKlNN.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/BKY2mpQ_.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/DaoNpzPl.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/PSwHsTUG.js" rel="modulepreload">
+		<link href="../_app/immutable/entry/app.NXNSem6Z.js" rel="modulepreload">
+		<link href="../_app/immutable/nodes/0.WJMq0Vzx.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/qo9C5cFe.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/C_aCwwQl.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/Dw-GnNv0.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/BEhaQGjl.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/BXj-6_bP.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/fmlpEXZn.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/C85nNH4M.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/D4x2T7b0.js" rel="modulepreload">
+		<link href="../_app/immutable/nodes/3.BuhEBlhA.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/D19s_54q.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/0fxFPW5C.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/dkEjhhVP.js" rel="modulepreload">
+		<link href="../_app/immutable/nodes/12.CRoEjav7.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/Dp0Kiiud.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/BxXOtsnp.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/CHHAiWpG.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/B6pWzvld.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/D9Bu_q-V.js" rel="modulepreload">
+		
+		<link href="../_app/immutable/assets/0.Ce6_Vyl5.css" rel="stylesheet">
+		<link href="../_app/immutable/assets/Kopfzeile.DzlSqt-T.css" rel="stylesheet">
+		<link href="../_app/immutable/assets/3.BDpwpvOf.css" rel="stylesheet">
+		<link href="../_app/immutable/assets/Privat.BDQaQ4Iu.css" rel="stylesheet">
+		<link href="../_app/immutable/assets/Liedfilter.BrvTMNji.css" rel="stylesheet">
+		<link href="../_app/immutable/assets/Uebungsleiste.BfzFrLsq.css" rel="stylesheet">
+		<link href="../_app/immutable/assets/12.BKcg1Kys.css" rel="stylesheet">
+	</head>
+	<body>
+		<div style="display: contents">
+			<script>
+				{
+					__sveltekit_8gdhio = {
+						base: new URL("..", location).pathname.slice(0, -1),
+						version: "1795454397043",
+						assets: "/accordion-trainer"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					import("../_app/immutable/entry/start.Caa4f3V_.js").then(async (kit) => {
+						kit.init(__sveltekit_8gdhio);
+						const app = await import("../_app/immutable/entry/app.NXNSem6Z.js");
+						kit.start(app, element);
+					});
+
+					if ('serviceWorker' in navigator) {
+						const script_url = '../service-worker.js';
+						const policy = globalThis?.window?.trustedTypes?.createPolicy(
+							'sveltekit-trusted-url',
+							{ createScriptURL(url) { return url; } }
+						);
+						const sanitised = policy?.createScriptURL(script_url) ?? script_url;
+						addEventListener('load', function () {
+							navigator.serviceWorker.register(sanitised, { type: 'module' });
+						});
+					}
+				}
+			</script>
+		</div>
+	</body>
+</html>

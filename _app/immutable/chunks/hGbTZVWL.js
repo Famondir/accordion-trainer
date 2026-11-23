@@ -1,0 +1,1 @@
+function e(e){let t=e?.lieder;return Array.isArray(t)?t.filter(e=>typeof e==`object`&&!!e&&typeof e.datei==`string`&&typeof e.abc==`string`):[]}export{e as t};

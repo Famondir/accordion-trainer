@@ -5,6 +5,9 @@ Noten spielen und lesen für Knopfakkordeon, Piano-Akkordeon und Keyboard, im Br
 
 - Eingabe über ein MIDI-Instrument, die Computertastatur oder das Mikrofon
 - Lieder im eigenen Tempo („Warten“) oder im Takt, Darstellung als Noten, Balken oder anfliegende Blöcke
+- Liederbuch: Lieder mit Noten, Text und Akkordzeichen ansehen und anhören, mit Klangfarbe und
+  mitgespielten Akkorden
+- Übungen zur Theorie: Noten lesen, Intervalle und Trichorde
 - Alles bleibt im eigenen Browser: Profile und Ergebnisse werden nirgends hochgeladen. Eine Sicherung gibt es
   unter „Einstellungen → Protokoll sichern“.
 

@@ -1,1 +1,0 @@
-import{B as e,K as t,R as n,ct as r,gt as i,ht as a,q as o}from"../chunks/E0jOO2ZS.js";import"../chunks/CW9-Khvd.js";import"../chunks/CANrOzOi.js";import"../chunks/BvDk3nmA.js";import"../chunks/BU4nuZmD.js";import{t as s}from"../chunks/CdK_XPv0.js";function c(c,l){i(l,!0),e(()=>{});var u=o(),d=r(u),f=e=>{s(e,{uebung:`noten`})};n(d,e=>{e(f)}),t(c,u),a()}export{c as component};
