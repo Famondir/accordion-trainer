@@ -1,1 +1,0 @@
-import{F as e}from"./C_aCwwQl.js";var t=t=>e(t);async function n(e,n){e.klangfarbe=n,await t(e)}async function r(e,n){e.liederbuch={...e.liederbuch,akkorde:n},await t(e)}async function i(e,n,r){e.liederbuch={...e.liederbuch,akkordLautstaerke:{...e.liederbuch?.akkordLautstaerke,[n]:r}},await t(e)}export{r as n,n as r,i as t};
