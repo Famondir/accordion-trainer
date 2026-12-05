@@ -1,0 +1,16 @@
+X:1
+T:The Black Velvet Band
+%lp id: openewld-the-black-velvet-band
+%lp herkunft: The Black Velvet Band (überliefert); Notentext aus OpenEWLD (F. Simonetta, doi.org/10.5281/zenodo.4332855)
+%lp sammlung: openewld
+%lp lizenz: gemeinfrei
+%lp genre: folk-en
+M:3/4
+L:1/8
+Q:1/4=100
+K:G
+z4 d2 | "D"d4 d2 | "G"B2 c3 d | "C"c2 B4 |
+B4 A2 | "G"G2 A2 B2 | "C"G2 F2 E2 | "D"D6 |
+"D7"D2 d2 c2 | "G"B4 B2 | "D"D2 E2 F2 | "G"G4 A2 |
+B4 G2 | "D7"A2 B2 c2 | F2 G2 A2 | "G"G6 |
+G4 z2 |]

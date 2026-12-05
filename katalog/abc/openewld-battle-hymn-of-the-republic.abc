@@ -1,0 +1,20 @@
+X:1
+T:Battle Hymn of the Republic
+%lp id: openewld-battle-hymn-of-the-republic
+%lp herkunft: Battle Hymn of the Republic (Julia Ward Howe); Notentext aus OpenEWLD (F. Simonetta, doi.org/10.5281/zenodo.4332855)
+%lp sammlung: openewld
+%lp lizenz: gemeinfrei
+%lp genre: populaer
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+z4 z2 z G | "C"G G G F E G c d | e e e d c2 c B | "F"A A A B c B c A |
+"C"G A G E G2 G G | G G G F E G c d | e e e d c2 c2 | "F"d2 d2 "G7"c2 B2 |
+"C"c6 z2 | G3 F E G c d | e4 c4 | "F"A3 B c B c A |
+"C"G4 E4 | G3 F E G c d | e4 c2 c2 | "F"d2 d2 "G7"c2 B2 |
+"C"c6 G G | "C"G G G F E G c d | e e e d c2 c B | "F"A A A B c B c A |
+"C"G A G E G2 G G | G G G F E G c d | e e e d c2 c2 | "F"d2 d2 "G7"c2 B2 |
+"C"c6 z2 | G3 F E G c d | e4 c4 | "F"A3 B c B c A |
+"C"G4 E4 | G3 F E G c d | e4 c2 c2 | "F"d2 d2 "G7"c2 B2 |
+"C"c6 z2 |]

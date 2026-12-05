@@ -1,0 +1,18 @@
+X:1
+T:La golondrina
+%lp id: openewld-la-golondrina
+%lp herkunft: La golondrina (Narciso Serradell Sevilla); Notentext aus OpenEWLD (F. Simonetta, doi.org/10.5281/zenodo.4332855)
+%lp sammlung: openewld
+%lp lizenz: gemeinfrei
+%lp genre: populaer
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+z4 z3/2 G,/2 C3/2 D/2 | "C"E3 D E3/2 F/2 G3/2 A/2 | "G7"A2- A/2 G/2 F/2 E/2 D3/2 G,/2 C3/2 D/2 | "C"E3 G ^F G A G |
+"G7"D3 F/2 E/2 D3/2 G,/2 C3/2 D/2 | "C"E3 D C c "Caug"c B | "F"c4 A A F D | "C"E3 G ^F G "G7"=F3/2 D/2 |
+"G"C4- C3/2 G,/2 C3/2 D/2 | "C"E3 D E3/2 F/2 G3/2 A/2 | "G7"A2- A/2 G/2 F/2 E/2 D3/2 G,/2 C3/2 D/2 | "C"E3 G ^F G A G |
+"G7"D3 F/2 E/2 D3/2 G,/2 C3/2 D/2 | "C"E3 D C c "Caug"c B | "F"c4 A A F D | "C"E3 G ^F G "G7"=F3/2 D/2 |
+"C"C4- C z/2 G/2 A3/2 G/2 | "G7"G2- (3:2:3G F D (3:2:3B, G A (3:2:3B c d | "C"e4 c3/2 e/2 d3/2 c/2 | "G7"c2 B2- (3:2:3B A B (3:2:3c B A |
+"C"G4 E z/2 G/2 G3/2 ^F/2 | G4 (3:2:3E E F (3:2:3G A B | "F"c4 A3/2 A/2 F3/2 D/2 | "C"E3 G ^F3/2 G/2 "G7"=F3/2 D/2 |
+"C"C4 z4 |]

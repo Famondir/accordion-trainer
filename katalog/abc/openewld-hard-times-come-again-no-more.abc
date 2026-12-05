@@ -1,0 +1,16 @@
+X:1
+T:Hard Times Come Again No More
+%lp id: openewld-hard-times-come-again-no-more
+%lp herkunft: Hard Times Come Again No More (Stephen Foster); Notentext aus OpenEWLD (F. Simonetta, doi.org/10.5281/zenodo.4332855)
+%lp sammlung: openewld
+%lp lizenz: gemeinfrei
+%lp genre: populaer
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+z4 z2 C D | "C"E2 E E E G2 E | "F"D C "G"C D "C"E2 A3/2 G/2 | G2 E2 "G"E C D3/2 D/2 |
+"C"C4 z2 C D | E2 E E E G2 E | "F"D C "G"C D "C"E2 A2 | G2 E2 "G"E C D3/2 D/2 |
+"C"C4 z2 E F | G2 z G G2 ^F G | "F"A4 "C"G2 z2 | c2 G2 "F"A2 "C"G2 |
+E E D3/2 C/2 "G"D2 C D | "C"E2 E E E G2 E | "F"D3/2 C/2 "G"C D "C"E2 A2 | G2 E2 "G"E C D3/2 C/2 |
+"C"C4 z4 |]

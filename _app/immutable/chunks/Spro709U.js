@@ -1,0 +1,1 @@
+var e=new URL(`../workers/worklet-d1teXBNf.js`,import.meta.url).href;export{e as default};

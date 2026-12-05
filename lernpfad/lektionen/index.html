@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="de">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="color-scheme" content="light dark" />
+		<meta name="robots" content="noindex, nofollow" />
+		<title>Accordion Trainer</title>
+		<meta name="description" content="Noten spielen und lesen für Knopfakkordeon, Piano-Akkordeon und Keyboard" />
+		<link rel="manifest" href="../../manifest.webmanifest" />
+		<link rel="icon" href="../../favicon.svg" />
+		<script>
+			// Gemerktes Farbschema vor dem ersten Zeichnen setzen, sonst blitzt das andere auf.
+			try {
+				var theme = localStorage.getItem('theme');
+				if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+			} catch (e) {}
+		</script>
+		<link href="../../_app/immutable/entry/start.knWzdcF7.js" rel="modulepreload">
+		<link href="../../_app/immutable/entry/payload.DSmR2FwN.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/CRzLMJPS.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/Cb71aGg9.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DiDanYmc.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DxAiKyMi.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DaoNpzPl.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/PSwHsTUG.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/D2vhCn5V.js" rel="modulepreload">
+		<link href="../../_app/immutable/entry/app.lAhpu20U.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/0.D8TDVvLS.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BWaJ3C7D.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/CTI1wSFq.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/CC-No1gY.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DjUkAh0p.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BIONOIv7.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DDIilCNr.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/CcPZW0r8.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DPeGuZgY.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/C85nNH4M.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BtFhjRMC.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/4.CGmlx8Ob.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/D1Djl-KQ.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/ITf3KmwY.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/C5kFhCZF.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/CPokmCIq.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/CdYSc0U_.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/C4y55mrH.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BupP9584.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/Cgc-spbi.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/MLvn-bKg.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DExFwjLN.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/21.DWukNNgP.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BNsL1IPc.js" rel="modulepreload">
+		
+		<link href="../../_app/immutable/assets/0.Btt8bOG_.css" rel="stylesheet">
+		<link href="../../_app/immutable/assets/GeraeteMarken.ChuU8Hvl.css" rel="stylesheet">
+		<link href="../../_app/immutable/assets/Bereichskopf.D9gJgvwo.css" rel="stylesheet">
+		<link href="../../_app/immutable/assets/Lernkarte.Dg0dMYZb.css" rel="stylesheet">
+		<link href="../../_app/immutable/assets/21.BkQoOVzW.css" rel="stylesheet">
+	</head>
+	<body>
+		<div style="display: contents">
+			<script>
+				{
+					__sveltekit_wocrcl = {
+						base: new URL("../..", location).pathname.slice(0, -1),
+						version: "1796482343322",
+						assets: "/accordion-trainer"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					import("../../_app/immutable/entry/start.knWzdcF7.js").then(async (kit) => {
+						kit.init(__sveltekit_wocrcl);
+						const app = await import("../../_app/immutable/entry/app.lAhpu20U.js");
+						kit.start(app, element);
+					});
+
+					if ('serviceWorker' in navigator) {
+						const script_url = '../../service-worker.js';
+						const policy = globalThis?.window?.trustedTypes?.createPolicy(
+							'sveltekit-trusted-url',
+							{ createScriptURL(url) { return url; } }
+						);
+						const sanitised = policy?.createScriptURL(script_url) ?? script_url;
+						addEventListener('load', function () {
+							navigator.serviceWorker.register(sanitised, { type: 'module' });
+						});
+					}
+				}
+			</script>
+		</div>
+	</body>
+</html>

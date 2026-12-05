@@ -1,1 +1,0 @@
-import{rt as e}from"./ndZZZUVq.js";import{r as t}from"./BppfG36m.js";var n=e({quelle:`tastatur`});function r(e=t().noten.quelle){n.quelle=e}export{n,r as t};

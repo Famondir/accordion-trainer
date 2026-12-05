@@ -1,0 +1,17 @@
+X:1
+T:Frankie and Johnny
+%lp id: openewld-frankie-and-johnny
+%lp herkunft: Frankie and Johnny (überliefert); Notentext aus OpenEWLD (F. Simonetta, doi.org/10.5281/zenodo.4332855)
+%lp sammlung: openewld
+%lp lizenz: gemeinfrei
+%lp genre: folk-en
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+"C"C D E A- "G7#5"A G A2 | "C"C C3 "G7#5"z4 | "C"C D E A- "G7#5"A G A2 | "C"C2 z2 "C7"z4 |
+"F"F G A c- c d2 A | c c3- c z A B | c2 c2 "F#dim"B2 A2 | "C"G2 E2 "A7"E _E2 D- |
+"D7"D8- | "G7"D z A G A G E2 | "F7"C8- | "C"C2 z2 "G7"z4 |
+C D E A- "G7#5"A G A2 | "C"C C3 "G7#5"z2 z C | "C"C D E A- "G7#5"A G A2 | "C7"C6 z2 |
+"F"F G A c- c d2 A | c c3- c z A B | c2 c2 "F#dim"B2 A2 | "C"G2 E2 "A7"E _E2 D- |
+"Fm6"D8- | "G7"D z A G A G3 | "F7"c8- | "C"c2 z2 z4 |]

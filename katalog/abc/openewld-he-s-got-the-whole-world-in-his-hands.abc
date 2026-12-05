@@ -1,0 +1,20 @@
+X:1
+T:He's Got the Whole World in His Hands
+%lp id: openewld-he-s-got-the-whole-world-in-his-hands
+%lp herkunft: He's Got the Whole World in His Hands (überliefert); Notentext aus OpenEWLD (F. Simonetta, doi.org/10.5281/zenodo.4332855)
+%lp sammlung: openewld
+%lp lizenz: gemeinfrei
+%lp genre: folk-en
+M:4/4
+L:1/8
+Q:1/4=100
+K:F
+z4 z c c c | "F"c4 A F3 | c d2 c- c c c c | "C7"B4 G E3 |
+"F"c d2 c- c c c c | c4 A F3 | c d2 c- c c c c | "C7"c2 c2 B G3 |
+"F"F4 z c c c | c2 c c A F3 | c d2 c- c c c c | "C7"B2 B B G E3 |
+"F"c d2 c- c c c c | c2 c c A F3 | c d2 c- c c c c | "C7"c2 c2 B G3 |
+"F"F4 z c c c | c c- c2 A F3 | c d2 c- c c c c | "C7"B B- B2 G E3 |
+"F"c d2 c- c c c c | c c- c2 A F3 | c d2 c- c c c c | "C7"c2 c2 B G3 |
+"F"F4 z c c2 | c2 c2 A F3 | c d2 c z c c2 | "C7"B2 B2 G E3 |
+"F"c d2 c z c c2 | c2 c2 A F3 | c d2 c- c c c c | "C7"c2 c2 B G3 |
+"F"F4- F z z2 |]

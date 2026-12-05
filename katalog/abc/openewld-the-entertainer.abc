@@ -1,0 +1,22 @@
+X:1
+T:The Entertainer
+%lp id: openewld-the-entertainer
+%lp herkunft: The Entertainer (Scott Joplin); Notentext aus OpenEWLD (F. Simonetta, doi.org/10.5281/zenodo.4332855)
+%lp sammlung: openewld
+%lp lizenz: gemeinfrei
+%lp genre: jazz
+M:4/4
+L:1/8
+Q:1/4=100
+K:C
+z z z z z z D ^D | "C"E c2 "C7"E c2 E "F"c- | c- c z2 "C"c d ^d z | "C"e c d "G7"e- e2 B d |
+"C"c A _A G- G D ^D z | "C"E c2 E "C7"c2 E "F"c- | c4 "C"c2 A G | "D"^F A c e e d c A |
+"G7"d4 z z D ^D | "C"E c2 E "C7"c2 E "F"c- | c4- "C"c c d ^d | e c d "G7"e- e z B d |
+"C"c A _A G G2 c d | "C"e c d "C7"e- e c d c | "F"e c d "Fm"e- e c d c | "C"e c d "G7"e- e2 d2 |
+"C"c2 z2 E F ^F z | "C"G2 A G- G E F ^F | "C"G2 A G- G e c G | "F"A B c d "Fm"e d c d |
+"C"G2 E F "G7"A G E F | "C"G2 A G- G E F ^F | "C"G2 A G- G A A ^A | "G"B B2 "D7"B- B A F D |
+"G7"G4 G E F ^F | "C"G2 A G- G E F ^F | G2 A G- G e c G | "F"A B c d "Fm"e d c d |
+"C"c4- c G ^F G | "Dm7"c2 A c- c/2 z/2 A c A | "C"G c e g- g e c A | "D7"A2 c2 "G7"e2 d c- |
+"C"c4 z z D ^D | "C"E c2 "C7"E c2 E "F"c- | c4- "C"c c d ^d | e c d e- "G7"e B d2 |
+"C"c A _A G- G z c d | e c d "C7"e- e c d c | "F"e c d e- e c d c | "C"e c d e- "G7"e B d2 |
+"C"c g "G"a2 "C"c'2 z2 |]

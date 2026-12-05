@@ -1,0 +1,24 @@
+X:1
+T:Down by the Riverside
+%lp id: openewld-down-by-the-riverside
+%lp herkunft: Down by the Riverside (überliefert); Notentext aus OpenEWLD (F. Simonetta, doi.org/10.5281/zenodo.4332855)
+%lp sammlung: openewld
+%lp lizenz: gemeinfrei
+%lp genre: folk-en
+M:4/4
+L:1/8
+Q:1/4=100
+K:Bb
+z4 z2 (3:2:3^c d c | "Bb"d2 F4 G2 | "Ebm6"B4 "Ebm6"c4 | "Bb6"z2 d2 d3 ^c |
+"F7"d "Bb"c2 "Bb"B- B4 | "F7"z2 c2 c3 =B | "F7"c "Bb"B2 "Bb"A- A4 | "Bb6"z2 d2 d3 ^c |
+"F7"d "Bb"c2 "Bb"B- B2 ^c2 | "Bb"d2 F4 G2 | "Ebm6"B4 "Ebm6"c4 | "Bb6"z2 d2 d3 ^c |
+"F7"d "Bb"c2 "Bb"B- B4 | "F7"c2 c4 e2 | "F7"d4 c4 | "Bb"B8- |
+"Bb7"B2 B2 c2 d2 | "Eb"e- e3 e2 e e- | "Eb"e8 | "Bb"d d3 d2 c2 |
+"Bb"B8 | "F7"c c3- c4 | "C7"B4 "F7"c4 | "Bb"d8 |
+"Bb7"z2 B2 c2 d2 | "Eb"e- e3 e2 e e- | "Eb"e8 | "Bb"d d3 d2 c2 |
+"Bb"B8 | "F7"c4 e4 | "F7"d4 c4 | "Bb"B8- |
+B8 | "Bb"F4 F3 G | "Bb"B B2 B B3 c | "Bb"d2 d2 d2 c2 |
+"Bb"B8 | "Eb"G4 G3 A | "Eb"B B2 B B3 B | "Eb"B2 B2 A2 G2 |
+"Bb"F8 | "Bb"F4 F3 G | "Bb"B B2 B B3 c | "Bb"d2 d2 d2 c2 |
+"Eb"B6 B B | c6 e2 | d4 c4 | "Bb"B8 |
+"Bb"B4 z B c d |]

@@ -1,0 +1,15 @@
+X:1
+T:Soldiers in the Park
+%lp id: openewld-soldiers-in-the-park
+%lp herkunft: Soldiers in the Park (Aubrey Hopwood, Lionel Monckton); Notentext aus OpenEWLD (F. Simonetta, doi.org/10.5281/zenodo.4332855)
+%lp sammlung: openewld
+%lp lizenz: gemeinfrei
+%lp genre: populaer
+M:4/4
+L:1/8
+Q:1/4=100
+K:Bb
+"Bb"d4 A B F G | D8 | d4 A B F G | "F7"A8 |
+F4 G F A B | c8 | d4 c G A c | F8 |
+"Bb"d4 A B F G | D8 | "Fm6"_A4 "G7"G =B d f | "Cm"e6 d e |
+"Eb"d G G G G2 c d | "Bb"c F F F F2 B2 | "Cm7"B A c A "F7"G F c F | "Bb"B8 |]

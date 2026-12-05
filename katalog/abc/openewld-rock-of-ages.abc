@@ -1,0 +1,15 @@
+X:1
+T:Rock of Ages
+%lp id: openewld-rock-of-ages
+%lp herkunft: Rock of Ages (Augustus Toplady, Thomas Hastings); Notentext aus OpenEWLD (F. Simonetta, doi.org/10.5281/zenodo.4332855)
+%lp sammlung: openewld
+%lp lizenz: gemeinfrei
+%lp genre: populaer
+M:3/4
+L:1/8
+Q:1/4=100
+K:C
+G A | "C"G2 E2 c A | G4 c d | "G"e2 d2 c B |
+"C"c4 B c | "G"d2 d2 B G | "C"c4 B c | "G"d2 d2 B G |
+"C"c4 G A | "C"G2 E2 c A | G4 c d | "G"e2 d2 c B |
+"C"c4 z2 |]

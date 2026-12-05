@@ -1,0 +1,21 @@
+X:1
+T:Kiss Me Again
+%lp id: openewld-kiss-me-again
+%lp herkunft: Kiss Me Again (Henry Blossom, Victor Herbert); Notentext aus OpenEWLD (F. Simonetta, doi.org/10.5281/zenodo.4332855)
+%lp sammlung: openewld
+%lp lizenz: gemeinfrei
+%lp genre: populaer
+M:3/4
+L:1/8
+Q:1/4=100
+K:G
+"G"B,2 C2 D2 | "Gmaj7"F6 | "G6"E2 D2 E2 | "G"B,6 |
+D2 E2 G2 | "G7"B4 A B | "C"E6- | "E7"E6 |
+"Am"C2 D2 E2 | B6 | A2 ^G2 A2 | E6 |
+"D7"F2 G2 A2 | "Daug"f4 e f | "G"B6 | "D7"d2 c2 A2 |
+"G"B,2 C2 D2 | "Gmaj7"F6 | "G6"E2 D2 E2 | "G"B,6 |
+"Em7"D2 E2 G2 | "G7"B4 A B | "C"e6- | "E7"e6 |
+"Gdim7"g2 F2 G2 | "F#7"f6 | "G"e2 ^C2 D2 | "E7"c6 |
+"A7"B2 E4 | "D7"B2 F2 B2 | "G"G6- | G6 |
+B2 B3 B | B6 | "A7"^c2 c4 | "D7"d2 d3 d |
+g6- | g6 |]

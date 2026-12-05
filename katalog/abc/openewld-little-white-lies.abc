@@ -1,0 +1,28 @@
+X:1
+T:Little White Lies
+%lp id: openewld-little-white-lies
+%lp herkunft: Little White Lies (Walter Donaldson); Notentext aus OpenEWLD (F. Simonetta, doi.org/10.5281/zenodo.4332855)
+%lp sammlung: openewld
+%lp lizenz: gemeinfrei
+%lp genre: jazz
+M:2/2
+L:1/8
+Q:1/4=100
+K:G
+z4 z2 "D7"z D | "G"B,2 D2 G2 B2 | "C"c6 "G"B2 | "C"c c "G"B2 A2 G2 |
+"Cm"_E8 | "G"z2 d B- "E7"B d B2 | "D7"d4 E4 | z2 d B- B d B2 |
+"G"E4- "D7"E3 D | "G"B,2 D2 G2 B2 | "C"c6 "G"B B | "C"c c "G"B2 A2 G2 |
+"Cm"_E8 | "G"z2 d B- "E7"B d B2 | "D7"d4 E4 | z2 d B- B d E2 |
+"G"G6 "Em"G2 | "B"F4- F ^G F2 | "F#7"F2 F F- F ^G F2 | "B"z2 F2- F ^G F2 |
+"F#7"F6 "A7"G2 | "D"A4- A B A2 | "A7"A2 A A- A B A2 | "D"z2 A2- "A7"A B "A7"A2 |
+"D7"A6 D2 | "G"B, B, D2 G2 B2 | "C"c6 "G"B2 | "C"c c "G"B2 A2 G2 |
+"Cm"_E8 | "G"z2 d B- "E7"B d B2 | "D7"d4 E4 | "D7"z2 d2 d ^d e2 |
+"Am7b5"G6 "D7"z D | "G"B,2 D2 G2 B2 | "C"c6 "G"B2 | "C"c c "G"B2 A2 G2 |
+"Cm"_E8 | "G"z2 d B- "E7"B d B2 | "D7"d4 E4 | z2 d B- B d B2 |
+"G"E4- "D7"E3 D | "G"B,2 D2 G2 B2 | "C"c6 "G"B B | "C"c c "G"B2 A2 G2 |
+"Cm"_E8 | "G"z2 d B- "E7"B d B2 | "D7"d4 E4 | z2 d B- B d E2 |
+"G"G6 "Em"G2 | "B"F4- F ^G F2 | "F#7"F2 F F- F ^G F2 | "B"z2 F2- F ^G F2 |
+"F#7"F6 "A7"G2 | "D"A4- A B A2 | "A7"A2 A A- A B A2 | "D"z2 A2- "A7"A B "A7"A2 |
+"D7"A6 D2 | "G"B, B, D2 G2 B2 | "C"c6 "G"B2 | "C"c c "G"B2 A2 G2 |
+"Cm"_E8 | "G"z2 d B- "E7"B d B2 | "D7"d4 E4 | "D7"z2 d2 d ^d e2 |
+"G"G6 z2 |]
