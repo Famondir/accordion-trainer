@@ -1,1 +1,0 @@
-import{N as e,V as t,at as n,bt as r,it as i,st as a,z as o}from"../chunks/DxAiKyMi.js";import{n as s,t as c}from"../chunks/9mOcRyVa.js";var l=t(`<!> <main><!></main> <!>`,1);function u(t,u){var d=l(),f=n(d);c(f,{bereich:`liederbuch`});var p=a(f,2),m=i(p);e(m,()=>u.children),r(p);var h=a(p,2);s(h,{bereich:`liederbuch`}),o(t,d)}export{u as component};
