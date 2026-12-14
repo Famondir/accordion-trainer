@@ -1,0 +1,1 @@
+import{t as e}from"./Dlm1qLWD.js";import{l as t,n}from"./D0Wnx9qX.js";async function r(r,i){let a=await e(r,i);return{belege:a?.belege??[],koennen:a?.koennen,kurs:t(n.alle,r,i,n.bereich,a)}}export{r as t};

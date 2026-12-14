@@ -1,1 +1,0 @@
-import{t as e}from"./CxRYbDTf.js";import{l as t,n}from"./D3CECvth.js";async function r(r,i){let a=await e(r,i);return{belege:a?.belege??[],koennen:a?.koennen,kurs:t(n.alle,r,i,n.bereich,a)}}export{r as t};
