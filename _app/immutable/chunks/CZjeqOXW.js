@@ -1,0 +1,1 @@
+import{ct as e}from"./D2UFDRFF.js";import{n as t}from"./CaMhKF9Z.js";var n=e({zaehler:0}),r=e=>e.replace(/\/$/,``);async function i(e){let i=new URL(e,location.href),a=r(i.pathname)===r(location.pathname);await t(i.pathname+i.search),a&&n.zaehler++}export{i as n,n as t};

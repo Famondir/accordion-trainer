@@ -1,0 +1,1 @@
+import{M as e,ht as t,mt as n}from"../chunks/D2UFDRFF.js";import{n as r}from"../chunks/CaMhKF9Z.js";import{l as i}from"../chunks/BG19Bg1n.js";function a(a,o){t(o,!0),e(()=>{r(`${i(`liederbuch`)}${location.hash}`,{replaceState:!0})}),n()}export{a as component};
